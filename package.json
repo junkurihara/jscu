@@ -29,7 +29,7 @@
   "devDependencies": {
     "@types/elliptic": "6.4.18",
     "@types/jest": "30.0.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@typescript-eslint/eslint-plugin": "8.75.0",
     "@typescript-eslint/parser": "8.75.0",
     "@vitest/browser": "5.1.2",
